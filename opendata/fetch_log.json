@@ -1,5 +1,5 @@
 {
- "run": "2026-11-01T02:11:48.357441Z",
+ "run": "2026-12-01T03:21:19.674679Z",
  "catalog": [
   {
    "id": "175201",
@@ -181,14 +181,14 @@
    "name": "探測_國庫署債務統計",
    "ok": true,
    "changed": true,
-   "bytes": 79857,
+   "bytes": 81213,
    "type": "text/html;charset=UTF-8"
   },
   {
    "name": "探測_國庫署首頁",
    "ok": true,
    "changed": true,
-   "bytes": 145674,
+   "bytes": 145969,
    "type": "text/html;charset=UTF-8"
   },
   {
@@ -243,13 +243,13 @@
   },
   {
    "name": "國庫署_債務舉借概況",
-   "ok": true,
-   "changed": false
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "name": "nta/D3-16F",
    "ok": true,
-   "period": "11508"
+   "period": "11510"
   },
   {
    "name": "nta/D3-17F",

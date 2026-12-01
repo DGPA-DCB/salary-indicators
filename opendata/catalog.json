@@ -631,7 +631,7 @@
   "title": "財政部115年度會計報表",
   "agency": null,
   "description": "財政部115年度各月份歲入累計表、經費累計表、平衡表等",
-  "updated": "2026-10-15 18:29:26",
+  "updated": "2026-11-13 13:29:08",
   "files": [
    {
     "desc": "財政部115年度1月會計月報",
@@ -685,6 +685,12 @@
     "desc": "財政部115年度9月會計月報",
     "format": "ZIP",
     "url": "https://www.mof.gov.tw/download/7ca662d639c04021944e84154019c97e",
+    "encoding": "UTF-8"
+   },
+   {
+    "desc": "財政部115年度10月會計月報",
+    "format": "ZIP",
+    "url": "https://www.mof.gov.tw/download/e3dc0e91551b48e39f629aada84e257e",
     "encoding": "UTF-8"
    }
   ]
@@ -1017,7 +1023,7 @@
   "title": "年度國內主要經濟指標",
   "agency": null,
   "description": "提供每年國內主要經濟指標(如經濟成長率、儲蓄率、失業率等等)",
-  "updated": "2026-10-01 14:14:21",
+  "updated": "2026-11-19 10:28:28",
   "files": [
    {
     "desc": "年度國內主要經濟指標",

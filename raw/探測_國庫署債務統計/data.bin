@@ -216,7 +216,7 @@ $(function() {
 	
 
 
-	<header class="header-short" style="background-image: url(/headerImg?type=backGround&path=c18ff4c219db40279d1632f1c29ec595)"><div class="accesskey"><a href="#a_U" id="a_U" accesskey="U" tabindex="2" title="上方功能區塊">:::</a><a href="#a_C" class="to-main" tabindex="1" title="跳到主要內容">跳到主要內容</a></div><div class="second-menu-top">
+	<header class="header-short" style="background-image: url(/headerImg?type=backGround&amp;path=c18ff4c219db40279d1632f1c29ec595)"><div class="accesskey"><a href="#a_U" id="a_U" accesskey="U" title="上方功能區塊">:::</a><a href="#a_C" class="to-main" title="跳到主要內容">跳到主要內容</a></div><div class="second-menu-top">
     <div>
         
             
@@ -249,10 +249,26 @@ $(function() {
             
         
     </div>
-</div><div class="header-width"><div class="logo-box">                             <h1>         <a href="/" title="財政部國庫署全球資訊網:回首頁" class="logo">             <img src="/headerImg?type=logo&path=c18ff4c219db40279d1632f1c29ec595" alt="財政部國庫署全球資訊網">         </a>     </h1>     <div class="hamburger-box">         <a href="javascript:void(0);" class="hamburger-logo" title="展開Menu">             <img src='/template/img/hamburger.png' alt="menu">         </a>     </div> </div><div class="function-header function-1"><ul><li class="header-function-top"></li><li class="header-function-center"><script type="text/javascript">
+</div><div class="header-width"><div class="logo-box">
+    
+        
+    
+    
+    <h1>
+        <a href="/" title="財政部國庫署全球資訊網:回首頁" class="logo">
+            <img src="/headerImg?type=logo&path=c18ff4c219db40279d1632f1c29ec595" alt="財政部國庫署全球資訊網">
+        </a>
+    </h1>
+    <div class="hamburger-box">
+        <a href="javascript:void(0);" class="hamburger-logo" title="展開Menu" aria-label="展開Menu"  aria-expanded="false" role="button">
+            <img src='/template/img/hamburger.png' alt="menu">
+        </a>
+    </div>
+</div>
+<div class="function-header function-1"><ul><li class="header-function-top"></li><li class="header-function-center"><script type="text/javascript">
 $(window).on('load',function(){
         $('div.search').show();
-$('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-button .gsc-search-button ').attr('title', '搜尋完成會有彈跳視窗');
+				 $('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-button .gsc-search-button ').attr('title','另開新視窗');
 				$('.gsc-input input[name=search]').css('background','');
         $('.search-text-hide-google a').click(function(){
             $.ajax({
@@ -262,7 +278,7 @@ $('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-b
                 data : { 
                     "query" : $(this).text(),
                     "type" : 'google_keyword',
-                    "csrfToken" : 'd0680860-97a8-470c-9555-c6614f532ee1'
+                    "csrfToken" : '9bd1c252-14f1-4e92-944f-836a77e95b04'
                 },
                 success : function (result) {
                     
@@ -283,7 +299,7 @@ $('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-b
                         data : { 
                             "query" : inputText,
                             "type" : 'google_keyword',
-                            "csrfToken" : 'd0680860-97a8-470c-9555-c6614f532ee1'
+                            "csrfToken" : '9bd1c252-14f1-4e92-944f-836a77e95b04'
                         },
                         success: function(data){
                             $('input.gsc-search-button:button').trigger('click');
@@ -297,7 +313,6 @@ $('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-b
 
 <div class="search-google">
 		<form style="display: flex;">
-		<a href="#a_S" id="a_S" accesskey="S" title="GOOGLE搜尋，會有彈跳視窗"aria-label="GOOGLE搜尋，會有彈跳視窗">::</a>
 			<script async src="https://cse.google.com/cse.js?cx=28704baa1add5f61b"></script>
 <div class="gcse-search"></div>
 			
@@ -318,14 +333,13 @@ $('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-b
 			</div>
 		</div> 
 	</div>
-
 </li><li class="header-function-bottom"><div class="header-text-size">
     <div class="title">字級大小</div>
     <div  class="text-button">
     
-        <a class="chgfontSize small" data-size="small" href="javascript:void(0);" title="字體大小(小)">小</a>
-        <a class="chgfontSize medium selected" data-size="medium" href="javascript:void(0);" title="字體大小(中)">中</a>
-        <a class="chgfontSize large" data-size="large" href="javascript:void(0);" title="字體大小(大)">大</a>
+        <a class="chgfontSize small" data-size="small" href="javascript:void(0);" role="button" aria-pressed="false" title="字體小">小</a>
+        <a class="chgfontSize medium selected" data-size="medium" href="javascript:void(0);" role="button" aria-pressed="true" title="字體中">中</a>
+        <a class="chgfontSize large" data-size="large" href="javascript:void(0);" role="button" aria-pressed="false" title="字體大">大</a>
     
     
     </div>
@@ -333,7 +347,7 @@ $('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-b
 	
     <div class="function-cabinet full one-block" style=""><div class="container"><div class="row"><div class="box col-lg-12 col-md-12 col-xs-12 big-content box-receive"><div class="menu-box">
     <div class="container-hide">
-        <a href="#">x</a>
+        <a class="hamburgerMenu" href="#" aria-label="關閉Menu" role="button">x</a>
     </div>
     <div class="rwd-header-function"></div>
     <div class="container-middle">
@@ -782,14 +796,14 @@ $('.search-google .gsc-control-cse table.gsc-search-box tbody tr td.gsc-search-b
 
 
     
-        <a class="chgfontSize small" data-size="small" role="button" href="javascript:void(0);" aria-pressed="false" title="字體大小(小)">
-            <img src='/template/img/small.png' alt="字體小 icon">
+        <a class="chgfontSize small" data-size="small" role="button" href="javascript:void(0);" aria-pressed="false"}>
+            <img src='/template/img/small.png' alt="字體小">
         </a>
-        <a class="chgfontSize medium selected" data-size="medium" href="javascript:void(0);" role="button" aria-pressed="true" title="字體大小(中)">
-            <img src='/template/img/medium.png' alt="字體中 icon">
+        <a class="chgfontSize medium selected" data-size="medium" href="javascript:void(0);" role="button" aria-pressed="true" >
+            <img src='/template/img/medium.png' alt="字體中">
         </a>
-        <a class="chgfontSize large" data-size="large" href="javascript:void(0);" role="button" aria-pressed="false" title="字體大小(大)">
-            <img src='/template/img/text-big.png' alt="字體大 icon">
+        <a class="chgfontSize large" data-size="large" href="javascript:void(0);" role="button" aria-pressed="false">
+            <img src='/template/img/text-big.png' alt="字體大">
         </a>
     
     
@@ -948,7 +962,7 @@ text-indent : 2em ;
 		<span>更新日期：114-12-23</span>
 	
 	
-		<span>點閱次數：97882</span>
+		<span>點閱次數：98673</span>
 	
 </div>
 
@@ -1718,7 +1732,7 @@ text-indent : 2em ;
             
             
             <li>
-                <h3>機關簡介</h3>
+                <span class="guide-title">機關簡介</span>
                 
                     
                     
@@ -1767,7 +1781,7 @@ text-indent : 2em ;
             
             
             <li>
-                <h3>公告訊息</h3>
+                <span class="guide-title">公告訊息</span>
                 
                     
                     
@@ -1796,7 +1810,7 @@ text-indent : 2em ;
             
             
             <li>
-                <h3>業務導覽</h3>
+                <span class="guide-title">業務導覽</span>
                 
                     
                     
@@ -1865,7 +1879,7 @@ text-indent : 2em ;
             
             
             <li>
-                <h3>政策績效</h3>
+                <span class="guide-title">政策績效</span>
                 
                     
                     
@@ -1914,7 +1928,7 @@ text-indent : 2em ;
             
             
             <li>
-                <h3>服務園地</h3>
+                <span class="guide-title">服務園地</span>
                 
                     
                     
@@ -2068,7 +2082,6 @@ text-indent : 2em ;
       <div class='accesskey  no-second'>
           <a href="#a_Z" id="a_Z" accesskey="Z" title="頁尾網站資訊區">:::</a>
       </div>
-      
       <div class="container-background">
           <div class="container-middle">
               <div class="footer-info">
@@ -2098,7 +2111,7 @@ text-indent : 2em ;
   
                   <div class="other">
                       
-                          <span>更新日期:115-10-30</span>
+                          <span>更新日期:115-12-01</span>
                       
                       
                   </div>
@@ -2114,6 +2127,12 @@ text-indent : 2em ;
   	                </div>
                   
               	
+                  
+                      <div>
+                          <a href="https://www.gov.tw/Default.aspx" title="我的E政府(另開視窗)" target="_blank">
+                              <img src="data:image/gif;base64,R0lGODlhKwAtANUhACAgIECinAYfHSmXkbze3Ge1sAB0bdrt7PD29lCqpJuenJjNygA+OxCLg3J0cgBPS3/Bvf7+/ri6uStAP+Pl4/v7+9na2T09PQApJ/Dx8Pj4+Pj5+BAQEA5gWP///wCDewAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAACEALAAAAAArAC0AAAb/QJBwSCwaj8ikcslsOp/QqHRKLXau2Kw2a916tZ+weEweF8votDp9XrvfZiJ87m7Tw4J8fm536/N9a4FqSnxycIWIh2+Jb2CKSGQBkwNlA5Rikw1iDZNhjQkIHqMeBJsfCQekpZULHgViBR4Ln0lhCR4HAR8NrgQfAx4ICWGyCJ25YqqVH4nLYx5hrrBi0x8EHsQBG7+1kR+jYQME5L/Yu2IQHhAfAaXXHujNtvCVAxDq0dbVr2Gq7t28HbmVixmuaO4QoCuA4FgxUtQEGoklihQCdqgqjjrAzF+yON8yFUggT2SBkuICdJQ4aM0DA3QauTHAIQ9MSAPfMBAiQAgDtZwT1xjoyXOIgJuE6KV5UITokAeClJIxgIEIAAcRFAAgggEpGZliOhQBICGEWQtbiXRAA9bAziEALmgwS7fChLQ+vc4L+WGoVQd0A5vVSuQoyJwf3sK1ILgxBbw+xRTyC1du48sR7haGqYSpVQWXQw+GDMJzEwCMRYt+LAXAhAqqY0dwQFoJANCxc4eQUPsIAAq6g2e4YNsB7ODBZ/e+jby5Wd5jgTt3niGt6+PTnSvHnb27hCAAOw==" border="0" height="31"  alt="我的E政府圖片" />
+                          </a>
+                      </div>
                   
  				 
  				   
