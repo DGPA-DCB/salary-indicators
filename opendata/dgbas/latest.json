@@ -1,9 +1,9 @@
 {
- "run": "2026-12-09",
+ "run": "2026-12-10",
  "wages": {
-  "source": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236856",
-  "title": "115年9月工業及服務業本國籍全時員工人數為753萬9千人，經常性薪資中位數為41,356元，平均數為52,522元，分別年增3.22%及3.14%",
-  "ods": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236856/表1.ods",
+  "source": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236928",
+  "title": "115年10月工業及服務業本國籍全時員工人數為754萬8千人，經常性薪資中位數為41,482元，平均數為52,622元，分別年增3.07%及2.90%",
+  "ods": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236928/表1.ods",
   "annual": {
    "106": {
     "regular": 39937.0,
@@ -44,12 +44,11 @@
   },
   "ytd": {
    "year": 115,
-   "to_month": 9,
-   "regular": 49152.0,
-   "regular_yoy": 2.93
+   "to_month": 10,
+   "regular": 49192.0,
+   "regular_yoy": 2.9
   },
   "t2_labels": [
-   "114-8",
    "114-9",
    "114-10",
    "114-11",
@@ -62,17 +61,18 @@
    "115-6",
    "115-7",
    "115-8",
-   "115-9"
+   "115-9",
+   "115-10"
   ],
   "ytd_total": {
    "year": 115,
-   "to_month": 9,
-   "cum": 609498.0,
-   "avg": 67722,
-   "yoy": 4.59,
+   "to_month": 10,
+   "cum": 671060.0,
+   "avg": 67106,
+   "yoy": 4.85,
    "prev_cum": null,
-   "from": "pdf:https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236856/薪資及生產力統計新聞稿11509.pdf",
-   "text": "前9個月累計總薪資平均數較上年同期增加4.59%"
+   "from": "pdf:https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236928/1-薪資及生產力統計新聞稿11510.pdf",
+   "text": "前10個月累計總薪資平均數較上年同期增加4.85%"
   },
   "annual_total": {
    "110": 56127,
