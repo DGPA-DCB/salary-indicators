@@ -1,0 +1,717 @@
+{
+ "run": "2026-12-18 08:38",
+ "list": [
+  {
+   "page": 1,
+   "url": "https://www.dgbas.gov.tw/News.aspx?n=3625&sms=11333",
+   "n": 40
+  },
+  {
+   "page": 2,
+   "url": "https://www.dgbas.gov.tw/News.aspx?n=3625&sms=11333&page=2&PageSize=20",
+   "n": 40
+  },
+  {
+   "page": 3,
+   "url": "https://www.dgbas.gov.tw/News.aspx?n=3625&sms=11333&page=3&PageSize=20",
+   "n": 40
+  },
+  {
+   "page": 4,
+   "url": "https://www.dgbas.gov.tw/News.aspx?n=3625&sms=11333&page=4&PageSize=20",
+   "n": 40
+  },
+  {
+   "page": 5,
+   "url": "https://www.dgbas.gov.tw/News.aspx?n=3625&sms=11333&page=5&PageSize=20",
+   "n": 20
+  }
+ ],
+ "items": [
+  {
+   "title": "88下半及89年度中央政府總預算追加(減)預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103512",
+   "year": null,
+   "kind": "案"
+  },
+  {
+   "title": "88下半及89年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104235",
+   "year": null,
+   "kind": "案"
+  },
+  {
+   "title": "88下半及89年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104245",
+   "year": null,
+   "kind": "法定"
+  },
+  {
+   "title": "88下半及89年度中央政府總預算追加(減)預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103511",
+   "year": null,
+   "kind": "追加"
+  },
+  {
+   "title": "83年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104316",
+   "year": 83,
+   "kind": "案"
+  },
+  {
+   "title": "83年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104323",
+   "year": 83,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "84年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104305",
+   "year": 84,
+   "kind": "案"
+  },
+  {
+   "title": "84年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104311",
+   "year": 84,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "85年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104294",
+   "year": 85,
+   "kind": "案"
+  },
+  {
+   "title": "85年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104300",
+   "year": 85,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "86年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104288",
+   "year": 86,
+   "kind": "案"
+  },
+  {
+   "title": "86年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104290",
+   "year": 86,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "87年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104283",
+   "year": 87,
+   "kind": "案"
+  },
+  {
+   "title": "87年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104284",
+   "year": 87,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "88年度中央政府總預算追加(減)預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103510",
+   "year": 88,
+   "kind": "案"
+  },
+  {
+   "title": "88年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104254",
+   "year": 88,
+   "kind": "案"
+  },
+  {
+   "title": "88年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104275",
+   "year": 88,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "88年度中央政府總預算追加(減)預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103509",
+   "year": 88,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "90年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104202",
+   "year": 90,
+   "kind": "案"
+  },
+  {
+   "title": "90年度中央政府總預算追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103508",
+   "year": 90,
+   "kind": "案"
+  },
+  {
+   "title": "90年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104228",
+   "year": 90,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "90年度中央政府總預算追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103507",
+   "year": 90,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "91年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104159",
+   "year": 91,
+   "kind": "案"
+  },
+  {
+   "title": "91年度中央政府總預算追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103506",
+   "year": 91,
+   "kind": "案"
+  },
+  {
+   "title": "91年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104187",
+   "year": 91,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "91年度中央政府總預算追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103505",
+   "year": 91,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "92年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104108",
+   "year": 92,
+   "kind": "案"
+  },
+  {
+   "title": "92年度中央政府總預算第二次追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103504",
+   "year": 92,
+   "kind": "案"
+  },
+  {
+   "title": "92年度中央政府總預算第一次追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103503",
+   "year": 92,
+   "kind": "案"
+  },
+  {
+   "title": "92年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104141",
+   "year": 92,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "92年度中央政府總預算第二次追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103502",
+   "year": 92,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "92年度中央政府總預算第一次追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103501",
+   "year": 92,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "93年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104065",
+   "year": 93,
+   "kind": "案"
+  },
+  {
+   "title": "93年度中央政府總預算追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103500",
+   "year": 93,
+   "kind": "案"
+  },
+  {
+   "title": "93年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104089",
+   "year": 93,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "93年度中央政府總預算追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103499",
+   "year": 93,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "94年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104019",
+   "year": 94,
+   "kind": "案"
+  },
+  {
+   "title": "94年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104048",
+   "year": 94,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "95年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103973",
+   "year": 95,
+   "kind": "案"
+  },
+  {
+   "title": "95年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104002",
+   "year": 95,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "96年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104376",
+   "year": 96,
+   "kind": "案"
+  },
+  {
+   "title": "96年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103965",
+   "year": 96,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "97年度中央政府總預算追加(減)預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103498",
+   "year": 97,
+   "kind": "案"
+  },
+  {
+   "title": "97年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103929",
+   "year": 97,
+   "kind": "案"
+  },
+  {
+   "title": "97年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103957",
+   "year": 97,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "97年度中央政府總預算追加(減)預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103497",
+   "year": 97,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "98年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103893",
+   "year": 98,
+   "kind": "案"
+  },
+  {
+   "title": "98年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103921",
+   "year": 98,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "99年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103857",
+   "year": 99,
+   "kind": "案"
+  },
+  {
+   "title": "99年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103885",
+   "year": 99,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "100年度中央政府追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103496",
+   "year": 100,
+   "kind": "案"
+  },
+  {
+   "title": "100年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103544",
+   "year": 100,
+   "kind": "案"
+  },
+  {
+   "title": "100年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103533",
+   "year": 100,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "100年度中央政府追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103495",
+   "year": 100,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "101年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103577",
+   "year": 101,
+   "kind": "案"
+  },
+  {
+   "title": "101年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103554",
+   "year": 101,
+   "kind": "法定",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "102年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103603",
+   "year": 102,
+   "kind": "案"
+  },
+  {
+   "title": "102年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103578",
+   "year": 102,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/103578/102c%E5%90%84%E6%A9%9F%E9%97%9C%E6%AD%B2%E5%87%BA%E4%B8%80%E7%B4%9A%E7%94%A8%E9%80%94%E5%88%A5%E7%A7%91%E7%9B%AE%E5%88%86%E6%9E%90%E7%B8%BD%E8%A1%A8.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/102/102ctab/102c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/102_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 24576
+  },
+  {
+   "title": "103年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103638",
+   "year": 103,
+   "kind": "案"
+  },
+  {
+   "title": "103年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103614",
+   "year": 103,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/103614/103c%E5%90%84%E6%A9%9F%E9%97%9C%E6%AD%B2%E5%87%BA%E4%B8%80%E7%B4%9A%E7%94%A8%E9%80%94%E5%88%A5%E7%A7%91%E7%9B%AE%E5%88%86%E6%9E%90%E7%B8%BD%E8%A1%A8.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/103/103ctab/103c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/103_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 30720
+  },
+  {
+   "title": "104年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103672",
+   "year": 104,
+   "kind": "案"
+  },
+  {
+   "title": "104年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103648",
+   "year": 104,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/public/data/dgbas01/104/104ctab/104c各機關歲出一級用途別科目分析總表.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/104/104ctab/104c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/104_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 25600
+  },
+  {
+   "title": "105年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103706",
+   "year": 105,
+   "kind": "案"
+  },
+  {
+   "title": "105年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103682",
+   "year": 105,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/public/data/dgbas01/105/105ctab/105c各機關歲出一級用途別科目分析總表.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/105/105ctab/105c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/105_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 25600
+  },
+  {
+   "title": "106年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103742",
+   "year": 106,
+   "kind": "案"
+  },
+  {
+   "title": "106年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103716",
+   "year": 106,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/public/data/dgbas01/106/106ctab/106c各機關歲出一級用途別科目分析總表.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/106/106ctab/106c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/106_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 31744
+  },
+  {
+   "title": "107年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103776",
+   "year": 107,
+   "kind": "案"
+  },
+  {
+   "title": "107年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103752",
+   "year": 107,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/public/data/dgbas01/107/107ctab/107c各機關歲出一級用途別科目分析總表.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/107/107ctab/107c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/107_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 31744
+  },
+  {
+   "title": "108年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103788",
+   "year": 108,
+   "kind": "案"
+  },
+  {
+   "title": "108年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104361",
+   "year": 108,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/public/data/dgbas01/108/108ctab/108c各機關歲出一級用途別科目分析總表.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/108/108ctab/108c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/108_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 32256
+  },
+  {
+   "title": "109年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104328",
+   "year": 109,
+   "kind": "案"
+  },
+  {
+   "title": "109年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=104329",
+   "year": 109,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/public/data/dgbas01/109/109ctab/109c各機關歲出一級用途別科目分析總表.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/109/109ctab/109c各機關歲出一級用途別科目分析總表.xls"
+   },
+   "saved": "raw/budget_ref/109_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 32768
+  },
+  {
+   "title": "110年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103831",
+   "year": 110,
+   "kind": "案"
+  },
+  {
+   "title": "110年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103854",
+   "year": 110,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/public/data/dgbas01/110/110ctab/110c各機關歲出一級用途別科目分析總表.pdf",
+    "xls": "https://ws.dgbas.gov.tw/public/data/dgbas01/110/110ctab/110c各機關歲出一級用途別科目分析總表.xls",
+    "ods": "https://ws.dgbas.gov.tw/public/data/dgbas01/110/110ctab/110c各機關歲出一級用途別科目分析總表.ods"
+   },
+   "saved": "raw/budget_ref/110_法定/各機關歲出一級用途別科目分析總表.xls",
+   "bytes": 25600
+  },
+  {
+   "title": "111年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=103801",
+   "year": 111,
+   "kind": "案"
+  },
+  {
+   "title": "111年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=200358",
+   "year": 111,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://www.dgbas.gov.tw/public/data/dgbas01/111/111Ctab/111C各機關歲出一級用途別科目分析總表.PDF",
+    "xls": "https://www.dgbas.gov.tw/public/data/dgbas01/111/111Ctab/111C各機關歲出一級用途別科目分析總表.xls",
+    "ods": "https://www.dgbas.gov.tw/public/data/dgbas01/111/111Ctab/111C各機關歲出一級用途別科目分析總表.ods"
+   },
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "112年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=227801",
+   "year": 112,
+   "kind": "案"
+  },
+  {
+   "title": "112年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=230689",
+   "year": 112,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://www.dgbas.gov.tw/public/data/dgbas01/112/112Ctab/112C各機關歲出一級用途別科目分析總表.PDF",
+    "xls": "https://www.dgbas.gov.tw/public/data/dgbas01/112/112Ctab/112C各機關歲出一級用途別科目分析總表.xls",
+    "ods": "https://www.dgbas.gov.tw/public/data/dgbas01/112/112Ctab/112C各機關歲出一級用途別科目分析總表.ods"
+   },
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "113年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=231560",
+   "year": 113,
+   "kind": "案"
+  },
+  {
+   "title": "113年度中央政府總預算追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=233263",
+   "year": 113,
+   "kind": "案"
+  },
+  {
+   "title": "113年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=232850",
+   "year": 113,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/232850/C各機關歲出一級用途別科目分析總表.PDF",
+    "xlsx": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/232850/C各機關歲出一級用途別科目分析總表.xlsx",
+    "ods": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/232850/C各機關歲出一級用途別科目分析總表.ods"
+   },
+   "saved": "raw/budget_ref/113_法定/各機關歲出一級用途別科目分析總表.xlsx",
+   "bytes": 16229
+  },
+  {
+   "title": "114年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=233556",
+   "year": 114,
+   "kind": "案"
+  },
+  {
+   "title": "114年度中央政府總預算追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=235165",
+   "year": 114,
+   "kind": "案"
+  },
+  {
+   "title": "114年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=234914",
+   "year": 114,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/234914/C各機關歲出一級用途別科目分析總表.PDF",
+    "xlsx": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/234914/C各機關歲出一級用途別科目分析總表.xlsx",
+    "ods": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/234914/C各機關歲出一級用途別科目分析總表.ods"
+   },
+   "saved": "raw/budget_ref/114_法定/各機關歲出一級用途別科目分析總表.xlsx",
+   "bytes": 16238
+  },
+  {
+   "title": "114年度中央政府總預算追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=235342",
+   "year": 114,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "115年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=235176",
+   "year": 115,
+   "kind": "案"
+  },
+  {
+   "title": "115年度中央政府總預算追加預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=236581",
+   "year": 115,
+   "kind": "案"
+  },
+  {
+   "title": "115年度中央政府總預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=236736",
+   "year": 115,
+   "kind": "法定",
+   "links": {
+    "pdf": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/236736/C各機關歲出一級用途別科目分析總表.PDF",
+    "xlsx": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/236736/C各機關歲出一級用途別科目分析總表.xlsx",
+    "ods": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11333/236736/C各機關歲出一級用途別科目分析總表.ods"
+   },
+   "saved": "raw/budget_ref/115_法定/各機關歲出一級用途別科目分析總表.xlsx",
+   "bytes": 16272
+  },
+  {
+   "title": "115年度中央政府總預算追加預算",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=236904",
+   "year": 115,
+   "kind": "追加",
+   "links": {},
+   "note": "內容頁未找到各機關歲出一級用途別科目分析總表"
+  },
+  {
+   "title": "116年度中央政府總預算案",
+   "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3625&s=236582",
+   "year": 116,
+   "kind": "案"
+  }
+ ],
+ "errors": []
+}
