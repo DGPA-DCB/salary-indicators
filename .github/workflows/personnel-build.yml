@@ -1,0 +1,26 @@
+name: 人事費共用明細資料（表5、表7）產製
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["中央政府總預算各機關歲出一級用途別科目分析總表下載"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["raw/local_budget/**", "raw/central_final/**", "raw/budget_ref/**", "raw/central_budget_seed.json", "scripts/build_personnel.py", ".github/workflows/personnel-build.yml"]
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install xlrd openpyxl
+      - run: python scripts/build_personnel.py
+      - run: |
+          git config user.name "DGPA 給與福利處（自動下載）"
+          git config user.email "drw@dgpa.gov.tw"
+          git add opendata/personnel
+          git diff --cached --quiet || git commit -m "人事費共用明細資料更新 $(TZ=Asia/Taipei date +%F)"
+          git pull --rebase origin main && git push origin main
