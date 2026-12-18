@@ -64,7 +64,11 @@ for url, title in seen.items():
             links = pick_links(html); item["links"] = links
             for ext in ("xlsx", "xls", "ods"):
                 if ext in links:
-                    b = get(links[ext]); d = f"{RAW}/{item['year']}_{kind}"
+                    try:
+                        b = get(links[ext])
+                    except Exception as e:
+                        item.setdefault("tried", []).append(f"{ext}: {str(e)[:80]}"); continue
+                    d = f"{RAW}/{item['year']}_{kind}"
                     os.makedirs(d, exist_ok=True)
                     fn = f"{d}/各機關歲出一級用途別科目分析總表.{ext}"
                     open(fn, "wb").write(b); item["saved"] = fn; item["bytes"] = len(b); break
