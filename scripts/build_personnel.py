@@ -80,10 +80,10 @@ def agency_key(name):
     return AKEY.get(n), n
 
 def central_final(f):
-    y = int(os.path.basename(f)[:3]); b = xlrd.open_workbook(f); names = b.sheet_names()
+    y = int(os.path.basename(f)[:3]); names = sheets_of(f)
     out, extra, tot = {}, {}, None
     if y <= 104:
-        s = b.sheet_by_name("Sheet1"); R = [[c.value for c in s.row(r)] for r in range(s.nrows)]
+        R = rows_of(f, "Sheet1")
         hdr = next(15 + [clean(x) for x in r[15:]].index("合計") for r in R[:10] if "合計" in [clean(x) for x in r[15:]])
         for r in R:
             if clean(r[1]) or clean(r[2]): continue
@@ -94,8 +94,10 @@ def central_final(f):
                 if k: out.setdefault(k, (v or 0) / 1000)
                 elif v: extra[raw] = v / 1000
     else:
-        s = b.sheet_by_name("總表") if "總表" in names else b.sheet_by_name("Sheet1")
-        for r in [[c.value for c in s.row(i)] for i in range(s.nrows)]:
+        R = rows_of(f, "總表" if "總表" in names else ("Sheet1" if "Sheet1" in names else names[0]))
+        for r in R:
+            r = list(r) + [None] * (4 - len(r))
+            if isinstance(r[2], int) and not isinstance(r[2], bool): r[2] = float(r[2])
             nm = clean(r[1]); v = num(r[3])
             if not nm: continue
             if "合" in nm and "計" in nm and isinstance(r[2], float):
@@ -130,7 +132,10 @@ def central_budget(f):
     return out, extra, tot
 
 central = {}
-for f in sorted(glob.glob("raw/central_final/*.xls")):
+_cf = {}
+for f in sorted(glob.glob("raw/central_final/*_總決算歲出用途別決算分析表.*")):
+    if f.rsplit(".", 1)[-1] in ("xls", "xlsx"): _cf.setdefault(os.path.basename(f)[:3], f)   # 同年度優先 .xls
+for f in [_cf[k] for k in sorted(_cf)]:
     y, out, extra, tot = central_final(f)
     c = central.setdefault(y, {}); c["final"] = out; c["final_src"] = f; c["final_total_src"] = tot[0] if tot else None
     c["expenditure_total"] = tot[1] if tot else None
