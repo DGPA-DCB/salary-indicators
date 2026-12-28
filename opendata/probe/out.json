@@ -2,19 +2,19 @@
  "err": [
   [
    "https://www.dgbas.gov.tw/",
-   "\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 41, in get\n  File \"<string>\", line 35, in allowed\nNameError: name 'urllib' is not defined. Did you forget to import 'urllib'\n"
+   ".sleep(1)\n                         ^^^^^^^^\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 42, in get\n  File \"<string>\", line 21, in raw\nNameError: name 'UA' is not defined\n"
   ],
   [
    "https://www.dgbas.gov.tw/News.aspx?n=3625&sms=11333",
-   "\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 41, in get\n  File \"<string>\", line 35, in allowed\nNameError: name 'urllib' is not defined. Did you forget to import 'urllib'\n"
+   ".sleep(1)\n                         ^^^^^^^^\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 42, in get\n  File \"<string>\", line 21, in raw\nNameError: name 'UA' is not defined\n"
   ],
   [
    "https://www.dgbas.gov.tw/SiteMap.aspx",
-   "\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 41, in get\n  File \"<string>\", line 35, in allowed\nNameError: name 'urllib' is not defined. Did you forget to import 'urllib'\n"
+   ".sleep(1)\n                         ^^^^^^^^\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 42, in get\n  File \"<string>\", line 21, in raw\nNameError: name 'UA' is not defined\n"
   ],
   [
    "https://www.dgbas.gov.tw/cp.aspx?n=1",
-   "\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 41, in get\n  File \"<string>\", line 35, in allowed\nNameError: name 'urllib' is not defined. Did you forget to import 'urllib'\n"
+   ".sleep(1)\n                         ^^^^^^^^\n  File \"/home/runner/work/salary-indicators/salary-indicators/scripts/probe.py\", line 9, in links\n    p=get(u).decode(\"utf-8\",\"replace\")\n      ^^^^^^\n  File \"<string>\", line 42, in get\n  File \"<string>\", line 21, in raw\nNameError: name 'UA' is not defined\n"
   ]
  ],
  "pages": {},
