@@ -1,5 +1,5 @@
 """探勘：主計總處網站中「地方總預算彙編」「中央政府總決算」清單頁位置。"""
-import re,json,traceback,os,html,time
+import re,json,traceback,os,html,time,ssl,urllib.request,urllib.parse,urllib.error,urllib.robotparser
 os.makedirs('opendata/probe',exist_ok=True)
 out={"err":[],"pages":{}}
 src=open('scripts/dgbas_fetch.py',encoding='utf-8').read(); exec(src[src.index("# --- 共用"):src.index("def ods_rows")])
