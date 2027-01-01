@@ -278,7 +278,7 @@ $(window).on('load',function(){
                 data : { 
                     "query" : $(this).text(),
                     "type" : 'google_keyword',
-                    "csrfToken" : '9bd1c252-14f1-4e92-944f-836a77e95b04'
+                    "csrfToken" : 'f880b8d9-778d-42c2-a5a2-90265dd2872b'
                 },
                 success : function (result) {
                     
@@ -299,7 +299,7 @@ $(window).on('load',function(){
                         data : { 
                             "query" : inputText,
                             "type" : 'google_keyword',
-                            "csrfToken" : '9bd1c252-14f1-4e92-944f-836a77e95b04'
+                            "csrfToken" : 'f880b8d9-778d-42c2-a5a2-90265dd2872b'
                         },
                         success: function(data){
                             $('input.gsc-search-button:button').trigger('click');
@@ -944,11 +944,12 @@ $(window).on('load',function(){
 margin-left : 0em;
 text-indent : 2em ;
 }
-</style><p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="font-family:標楷體;"><span style="font-size:12pt"><span style="line-height:18.0pt">100年下半年因歐債危機影響全球經濟復甦步調，致中央政府總預算101年度稅課收入決算數較預算數減少280億元，歲入歲出差短較100年度擴大。</span></span></span></p>
-<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="font-family:標楷體;"><span style="font-size:12pt"><span style="line-height:18.0pt">102年第4季起經濟成長動能加速，出口、投資及消費均高於預期，使歲入歲出差短較101年度縮小。103年起，政府推動財政健全措施，在稅制調整效益顯現及經濟復甦下，103年度至108年度稅課收入決算數分別較預算數增加721億元、1,457億元、938億元、536億元、617億元及390億元，歲入歲出差短持續縮減並轉為賸餘，包括106年度至108年度決算數歲入歲出分別賸餘25億元、1,109億元及1,207億元。</span></span></span></p>
-<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="font-family:標楷體;"><span style="font-size:12pt"><span style="line-height:18.0pt">109年起受嚴重特殊傳染性肺炎影響，109年度稅課收入未如預期，惟非稅課收入受惠一次性大額收入挹注，總決算歲入歲出仍賸餘1,303億元，110年及111年受惠景氣回溫及遞延稅款繳庫，110年度及111年度歲入歲出賸餘分別為2,979億元及4,993億元，連續2年創新高，112年度及113年度為因應國內外政經局勢及當前施政重點，歲入歲出同步成長，因歲入執行良好，由預算差短轉為決算賸餘分別為2,796億元及3,597億元。</span></span></span></p>
-<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="font-family:標楷體;"><span style="font-size:12pt"><span style="line-height:18.0pt">114年度配合施政需要擴增歲出規模，惟總預算歲出經大幅刪減，歲入歲出賸餘2,398億元，嗣經追加歲出預算819億元，歲入歲出賸餘下降至1,579億元。115年度因114年3月21日公布之財政收支劃分法修正中央地方稅課收入劃分比率，致中央稅課收入減少，惟為因應國內外政經局勢發展及配合當前施政重點，115年度中央政府總預算案適度擴大總預算歲出規模，歲入歲出差短1,727億元。</span></span></span></p>
-<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><br> <img alt="中央政府總預算歲入歲出及餘絀趨勢圖" src="/getCKEditorImage?localFileName=%2Fupload%2Fcontent%2Fimage%2Fnta_840_67%2F1765850385543_8981939161283651.png&amp;portalUuid=c18ff4c219db40279d1632f1c29ec595" style="width: 1091px; height: 691px;"></p>
+</style><p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="line-height:18.0pt">100年下半年因歐債危機影響全球經濟復甦步調，致中央政府總預算101年度稅課收入決算數較預算數減少280億元，歲入歲出差短較100年度擴大。</span></p>
+<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="line-height:18.0pt">102年第4季起經濟成長動能加速，出口、投資及消費均高於預期，使歲入歲出差短較101年度縮小。103年起，政府推動財政健全措施，在稅制調整效益顯現及經濟復甦下，103年度至108年度稅課收入決算數分別較預算數增加721億元、1,457億元、938億元、536億元、617億元及390億元，歲入歲出差短持續縮減並轉為賸餘，包括106年度至108年度決算數歲入歲出分別賸餘25億元、1,109億元及1,207億元。</span></p>
+<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="line-height:18.0pt">109年起受嚴重特殊傳染性肺炎影響，109年度稅課收入未如預期，惟非稅課收入受惠一次性大額收入挹注，總決算歲入歲出仍賸餘1,303億元，110年及111年受惠景氣回溫及遞延稅款繳庫，110年度及111年度歲入歲出賸餘分別為2,979億元及4,993億元，連續2年創新高，112年度及113年度為因應國內外政經局勢及當前施政重點，歲入歲出同步成長，因歲入執行良好，由預算差短轉為決算賸餘分別為2,796億元及3,597億元。</span></p>
+<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><span style="line-height:18.0pt">114年度配合施政需要擴增歲出規模，惟總預算歲出經大幅刪減，歲入歲出賸餘2,398億元，嗣經追加歲出預算及審計部審定，歲入歲出賸餘2,464億元，延續近年總決算連年賸餘成果。115年度因114年3月21日公布之財政收支劃分法修正中央地方稅課收入劃分比率，致中央稅課收入減少，惟受惠經濟成長115年度稅課收入大幅成長，減少新版財政收支劃分法對中央財政衝擊，歲入歲出差短475億元。116年度AI持續蓬勃發展帶動需求，整體稅課收入仍呈成長趨勢，另為落實照顧國民生活與實現公平正義之政策目標，116年度中央政府總預算案適度擴大總預算歲入歲出規模，歲入歲出平衡、嚴守財政紀律。</span></p>
+<p style="margin-top:12px; text-align:justify; text-indent:28.0pt"><img alt="100年度至116年度中央政府總預算歲入歲出及餘絀趨勢圖" src="/getCKEditorImage?localFileName=%2Fupload%2Fcontent%2Fimage%2Fnta_840_67%2F1797577856178_0525920907290436.png&amp;portalUuid=c18ff4c219db40279d1632f1c29ec595" style="width: 1045px; height: 644px;"></p>
+<p style="margin-top:12px; text-align:justify; text-indent:28.0pt">&nbsp;</p>
 <p align="center" class="MsoNormal" style="text-align:center">&nbsp;</p></article>
 
 <div class="info">
@@ -956,13 +957,13 @@ text-indent : 2em ;
 		<span>發布單位：庫務管理組</span>
 	
 	
-		<span>發布日期：114-12-15</span>
+		<span>發布日期：115-12-18</span>
 	
 	
-		<span>更新日期：114-12-23</span>
+		<span>更新日期：115-12-18</span>
 	
 	
-		<span>點閱次數：98673</span>
+		<span>點閱次數：99315</span>
 	
 </div>
 
@@ -979,6 +980,80 @@ text-indent : 2em ;
 				<h3>附件下載</h3>
 			
 
+			
+				
+				
+					
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+				
+					
+					
+					
+					
+					
+					
+						
+					
+					
+					
+					
+					
+				
+				
+				
+				
+				
+				
+				<div>
+					<a  class="file-ods" href="/download/238f873af654452f8258dba375da7814" title="下載：100年度以來中央政府總預算編列與執行情形.ods">100年度以來中央政府總預算編列與執行情形</a>
+				</div>
+			
+				
+				
+					
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+				
+					
+					
+					
+					
+					
+					
+					
+						
+					
+					
+					
+					
+				
+				
+				
+				
+				
+				
+				<div>
+					<a  class="file-pdf" href="/download/5986b3bf92fc4b46ae37a9944e4d1c8e" title="下載：100年度以來中央政府總預算編列與執行情形.pdf">100年度以來中央政府總預算編列與執行情形</a>
+				</div>
 			
 				
 				
@@ -1012,9 +1087,11 @@ text-indent : 2em ;
 				
 				
 				
+					
+				
 				
 				<div>
-					<a  class="file-pdf" href="/download/44a3b82dc90843098aef1d550619ea55" title="下載：100年度以來中央政府總預算編列與執行情形.pdf">100年度以來中央政府總預算編列與執行情形</a>
+					<a style='display: none' class="file-pdf" href="/download/44a3b82dc90843098aef1d550619ea55" title="下載：100年度以來中央政府總預算編列與執行情形.pdf">100年度以來中央政府總預算編列與執行情形</a>
 				</div>
 			
 				
@@ -1049,9 +1126,11 @@ text-indent : 2em ;
 				
 				
 				
+					
+				
 				
 				<div>
-					<a  class="file-ods" href="/download/c66691b34cb44610aeadb09878c11238" title="下載：100年度以來中央政府總預算編列與執行情形.ods">100年度以來中央政府總預算編列與執行情形</a>
+					<a style='display: none' class="file-ods" href="/download/c66691b34cb44610aeadb09878c11238" title="下載：100年度以來中央政府總預算編列與執行情形.ods">100年度以來中央政府總預算編列與執行情形</a>
 				</div>
 			
 				
@@ -2111,7 +2190,7 @@ text-indent : 2em ;
   
                   <div class="other">
                       
-                          <span>更新日期:115-12-01</span>
+                          <span>更新日期:115-12-31</span>
                       
                       
                   </div>
@@ -2121,7 +2200,7 @@ text-indent : 2em ;
               	
                   
   	                <div>
-  	                    <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20231123172127" title='通過AA無障礙網頁檢測' target="_blank">
+  	                    <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20261116114010" title='通過AA無障礙網頁檢測' target="_blank">
   	                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAYAAABjyArgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAooSURBVGhD7Zh/TFbXHca/9wVFCwgI8tIiBaFT5grW6ZwuK9ooMdV02mzWRJtq3KJZpjPqlppuNlu7Nq5NNat1i2btOjuXTNdF69bFAml0sf5o2Kq4TrqC0qqVNypgYSDIe/f9nPseuPDysq2DP9a9T3Jzzz33nHPPfc5znvM9x1nwVOIcEfmBXnEMPS5AcLMm0rznOIYaAb3i5A4jIDiOYUSc4GFGnOAhws1WkfZm19z9YJFzI+keJI9KN/e2Dta/OADEhW+5kqnp7NtcGTdS5PYUV4LJIrlpHoUn6x15ocqRrCJH0sY7Jm9Agpff+7iU5M+WvX96IpLjAcLrG0/LvNJH9Fph8g6eel5abzbLmvJtcuDUT6SxpcGUCably6yJi0yZYHq+NDY3mDSDVxicIqGWC7Lt0NdN3r5NV2Xzr+bKam2jP8inLfs92iq5c7ZUntljns98cERqGo6YNKAsfYgF3rfebIkSz60Oka4OV7ISRclzJXuUSI4SmZMicscYV3Iz9O7pblBUvevId37vyB1TPHNI+MzcQJ8YGPJWlz8n/9BOLPj8apleOF9K8+fIklnfla7um1Jdf9gQd+K918z7+tBpWXv/T80Pl09ZIcW5X5Q/1x2WLu0xpHx4vVZGJo42+cH0Ajl3+aQkJY4yhNcoOQzkZ3NnmkGhTqk+t+m3GYDj7x00+eI4kpESlOVlj8v+t56VI3/bZ/owPqtYqs780pRn4Nbdv1MWz1iv/Voj1doH8v2A3K0PV5k+hCKDUJjqyuoJYVlVHJa1011ZMtmVhZNcmVPkyvQ7RYpzVKFKbqoSHmoXqf/YkbNNjpwIBaTysiMHG7gHTP60LFeuqdIPKcmpOZ6CozyYjvPxXRUbzc9BHGmwO3IHDATlKJ+clGaIytYfSNEfJY2KIPRELSS9Y36O9kJKbGHwHpMmD+VPyC41gzpr0qIecuv0vVUtM4o0dRbN+LZ5tja24YGXIu08Z57X/nya+R6D4QezZsc3qnvqWaxWYssKXKNOCKy57kiVEvfruoBsPxuQzW8nyKqjCbLwcKIsez1RVr0SkB9WBGTv+0rspYApby/AQPgRpWBGH2JQ1fjMSZKnFwrOSA6aOz+Zl1ksxeNnqgovyNF3f6Ok6hArmtoapan1irz85vfMT6+87ykpzLnHkE4ZSIdE2uVOuU5VLYNUWfOK+XmeufMNvsWM4WJQMlJUTv3AoF+8Vqtqf81cAKshXXvppHkGI3XWVNe/Ydpl5lgFo7ykBJEf/SVB9tYlSGOHI2231PpUmbwrHYuDOnJF05eqw9LxsVrlNVNVsrIcmX172JS/2ObI8rvCkpUqsuvYIArG8/ixgRRs3wHyUAXkQKDFzIlfMXerIPxxbskjRuWVOp1RJ/6HdwM7Y2ZpPdu2BUq04Fv9QZ5fkaQ3PvCimQW2fQsG1+/VFpC4rUaJbfcI2fqFbtlwd9hYBxfpLVO71Z9FupVIi8427XswbN5TJxaiCGb06ThTlztWQBrgXxa8s94HEXTe/wO7KjbJ+dAZk8avAdM8O63AWAmLFSq3dnLg7eejSLQWYWG/YS//QkU/fqz9o/1HVQifFNjDeSUdwrlInwipynWxS/PteVODnp1gK3hwLERZBAtAjv78vuPPSHNro1EwBJ5vPGOIYjqyEE0rmm+mM4rkp5jyTMPzqkKsgnJlk5easvuPPytln1tq2kftvHvyt1816dpLp8wCuPOP3zJq3q/fpQ7t8m3KMshB/QaLWpFaDuUhlAH22jtnrK1s8kO66O2JLKie5yMK2rFg0PwW0R/HdfF6/cOAdIU1qtCLNHngNp32I9Rjs+4KyKgxWIm3yFn/xSKA3yKiCN6+8pgSdMVMMaYbK/ZGXUhefvMx2bLkVeOH+FhlzR45qKqDTDqMZ/9Cy5gVWr2Zn+dndldu0ihjpyGQqANiGIiinCk+AlcYUru6NYrQEKxZv7/36BPy6IN7zTcA0QrfoW+UQ/E8U58ZQJSBCCzaNHSEYAaGcn4gAvrXHy0XXQmddaWz0ZVEJTBRY91F+WEZm+R5bLKGcA+XutKuttzU6T0vyAvLSPXwkKp9IIKj4mCmqfVCprCJBga4948l/fUsbJ7/Tn3uNqb2lwNYht9q+oMBSlE/p52hRFj99fwxjyCQoTuK2WVOj78SRUDgsqKwUSzRBeQThWAja99KkD/M90x66jOB2HEwigSMTll2k0wf50p9s5Kp04FRD452ZWZmkxSmtEtzpypF84Gt54fN89+JdZme/vL+dKypa0H9gdT338JVbm985Jo7SEh2xMlwJE93a9VXA3rp/3eJ5OnOjfiXxZH/D47GVhypbelVMLu59MF2cqyeW2d0G5IBYcjmUzoPFAPl87FPA7CI5kuu8dnMooBZ2P4TWAUXPxaQotmeggdc/pA9JLJCQiJpQpWNJdH55H1awPnBjDmOTJ3pRQ0AsVlBMQBX3wnL9QuusRTA+8EQRXCJBtZcYNvZBNmuMSLI1qkwIdLYkxqU23zyZmUP/pH/FWB/L5V1y44vebN0Xm7YpBEXhz1X61xpUXdqanCl7aprPJj3G0tix8GRsemFn6zF2gBK7Y95ua6kjOgtR8Bdf7NQt7HrzYIF2JQQXpmttC5MbDL8cS3PrPAsahbsyvzbYMqwg+NuD4JYHIk+GjWM41u0ybeAfbZ9AEQshJPbD60yCyPtsIhyztEfrV3eLg6v5W43HyHdZNzq6CsiCCdyANSLhSgPZtW0Cv53wapaWNZkTt9sNECkwc/a0zZCty1LftezKxyrW++V9z1tyALU45yB+JeDIOpwjsFZA+2W62BVaNmUpHTNe9HE0YR0y+7dIgufHmHaYLAYIFseUIdyxOkVOlDl2ifOKz4JLp8OS7sGTjpmkqtRAnc/rAc/uCMgnRM9c4hSsAU+i0UwmvistQdCkl3nvMpr1KvJRyWs/v7tabmSgPL8SmlV9UEAQK2cF1gFo/afvbFe5k9ZpXkFZgMBmRbJmqauf1seCygUUm2aC1VTf10McvHSpRrT1oYiGYq/3uhV5gddXuiFcv/V4peqVhM5rogmmOkADvh2KJwcfV99CBxo6D05Ir3hbg3MdQp2KnnsmmwMi3K2fO1VM8WZ1pzbomqr2PG6WSGf8lgCBIwbk9cnNmY3ZkEZW5ZzCz/soKH6WGBjQt1Y8XOyToIv57l6RTIM/DO5dzG/rD780Q0vjT2836QhbYH3DALe8mQQZREYOwcY6zRw9odfVv4PVSX2+DILwb65t2S3KpotI6RY//QTB7CI7PTeXrS2X5eU0WMjT957ytv6wCrPbk4s7CCw4ejfpuMEzHsGE1hCaZc8WzcW+KfCMb2UeKdpHlgEOYh3VWsMSFF6H+oM/q7x8jePJPSofMA4mNWRAw5r8oAgeoQ6w/76QB+CFxeEjcL/32HXLTu7LQYkOI6hQ1x6w4w4wcOMOMHDDAge+qOpOCIQ+SckhGl2baAY5AAAAABJRU5ErkJggg==" border="0" height="31" alt='通過AA無障礙網頁檢測' />
   	                    </a>
   	                </div>

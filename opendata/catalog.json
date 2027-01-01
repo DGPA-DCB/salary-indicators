@@ -539,12 +539,12 @@
   "title": "111年度中央政府總預算－人工表",
   "agency": null,
   "description": "提供111年度中央政府總預算相關人工表",
-  "updated": "2023-07-27 15:51:43",
+  "updated": "2026-12-14 17:23:12",
   "files": [
    {
     "desc": "",
     "format": "ZIP",
-    "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231027/111c%E2%80%931.zip",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231027/111c-1.zip",
     "encoding": "UTF-8"
    }
   ]
@@ -631,7 +631,7 @@
   "title": "財政部115年度會計報表",
   "agency": null,
   "description": "財政部115年度各月份歲入累計表、經費累計表、平衡表等",
-  "updated": "2026-11-13 13:29:08",
+  "updated": "2026-12-15 13:27:02",
   "files": [
    {
     "desc": "財政部115年度1月會計月報",
@@ -691,6 +691,12 @@
     "desc": "財政部115年度10月會計月報",
     "format": "ZIP",
     "url": "https://www.mof.gov.tw/download/e3dc0e91551b48e39f629aada84e257e",
+    "encoding": "UTF-8"
+   },
+   {
+    "desc": "財政部115年度11月會計月報",
+    "format": "ZIP",
+    "url": "https://www.mof.gov.tw/download/555329b838574bc9be4080bbf402845b",
     "encoding": "UTF-8"
    }
   ]

@@ -253,7 +253,7 @@ $(window).on('load',function(){
                 data : { 
                     "query" : $(this).text(),
                     "type" : 'google_keyword',
-                    "csrfToken" : 'e021c835-4abe-478c-a2cc-3a04daa1b77c'
+                    "csrfToken" : '00f30748-238f-460c-8dd9-66389127267c'
                 },
                 success : function (result) {
                     
@@ -274,7 +274,7 @@ $(window).on('load',function(){
                         data : { 
                             "query" : inputText,
                             "type" : 'google_keyword',
-                            "csrfToken" : 'e021c835-4abe-478c-a2cc-3a04daa1b77c'
+                            "csrfToken" : '00f30748-238f-460c-8dd9-66389127267c'
                         },
                         success: function(data){
                             $('input.gsc-search-button:button').trigger('click');
@@ -836,40 +836,40 @@ dots: true
 						<li>
 						
 							<a
-								href="/singlehtml/17?cntId=994dd0a87dcc4fc898820a00a7d89044"
-								title='115年度第10次直轄市及縣(市)獲配菸酒稅撥付'
+								href="/singlehtml/17?cntId=722c2ada65ad4a1daaa271af2d6461d8"
+								title='116年度國庫券發行公告'
 								
 								
-								 title='115年度第10次直轄市及縣(市)獲配菸酒稅撥付'>
+								 title='116年度國庫券發行公告'>
 						 
 							 
 							
 								<p>
 									
-									115年度第10次直轄市及縣(市)獲配菸酒稅撥付
+									116年度國庫券發行公告
 								</p> 
 								 
-								<span class="time">115-11-30</span> 
+								<span class="time">115-12-30</span> 
 							</a>
 						</li>
 					
 						<li>
 						
 							<a
-								href="/singlehtml/17?cntId=dfc0c4bb49f44f2bbebddb0dd7bc5520"
-								title='115年度國庫券發行公告'
+								href="/singlehtml/17?cntId=910a127c3d544bba92df3802c6c455e8"
+								title='116年度公債發行公告'
 								
 								
-								 title='115年度國庫券發行公告'>
+								 title='116年度公債發行公告'>
 						 
 							 
 							
 								<p>
 									
-									115年度國庫券發行公告
+									116年度公債發行公告
 								</p> 
 								 
-								<span class="time">115-11-27</span> 
+								<span class="time">115-12-30</span> 
 							</a>
 						</li>
 					
@@ -889,47 +889,47 @@ dots: true
 									國債鐘資料
 								</p> 
 								 
-								<span class="time">115-11-25</span> 
+								<span class="time">115-12-30</span> 
 							</a>
 						</li>
 					
 						<li>
 						
 							<a
-								href="/singlehtml/17?cntId=46c30ccc22844fe98ee02123e8f261ad"
-								title='最新各級政府公共債務統計表'
+								href="/singlehtml/17?cntId=39f4c3f1033c4d0d93ecf96e972cb651"
+								title='115年度第11次直轄市及縣(市)獲配菸酒稅撥付'
 								
 								
-								 title='最新各級政府公共債務統計表'>
+								 title='115年度第11次直轄市及縣(市)獲配菸酒稅撥付'>
 						 
 							 
 							
 								<p>
 									
-									最新各級政府公共債務統計表
+									115年度第11次直轄市及縣(市)獲配菸酒稅撥付
 								</p> 
 								 
-								<span class="time">115-11-18</span> 
+								<span class="time">115-12-28</span> 
 							</a>
 						</li>
 					
 						<li>
 						
 							<a
-								href="/singlehtml/17?cntId=692d125cd5a84cf4bd559837aeee0fd9"
-								title='115年度公債發行公告'
+								href="/singlehtml/17?cntId=09b9733b02444314885115d2c55884b8"
+								title='115年度國庫券標售結果(截至115年12月16日標售結果)'
 								
 								
-								 title='115年度公債發行公告'>
+								 title='115年度國庫券標售結果(截至115年12月16日標售結果)'>
 						 
 							 
 							
 								<p>
 									
-									115年度公債發行公告
+									115年度國庫券標售結果(截至115年12月16日標售結果)
 								</p> 
 								 
-								<span class="time">115-11-17</span> 
+								<span class="time">115-12-22</span> 
 							</a>
 						</li>
 					
@@ -971,100 +971,100 @@ dots: true
 						<li>
 						
 							<a
-								href="/singlehtml/238?cntId=b9ac05db32044854ab5ed7b952392679"
-								title='115年截至10月底無人承認繼承遺產現金解繳國庫情形'
+								href="/singlehtml/238?cntId=abd417933acb4bc48515549fa4f50cb9"
+								title='發現偽冒普發現金網站 財政部：已啟動必要防護措施以防詐騙'
 								
 								
-								 title='115年截至10月底無人承認繼承遺產現金解繳國庫情形'>
+								 title='發現偽冒普發現金網站 財政部：已啟動必要防護措施以防詐騙'>
 						 
 							 
 							
 								<p>
 									
-									115年截至10月底無人承認繼承遺產現金解繳國庫情形
+									發現偽冒普發現金網站 財政部：已啟動必要防護措施以防詐騙
 								</p> 
 								 
-								<span class="time">115-11-26</span> 
+								<span class="time">115-12-30</span> 
 							</a>
 						</li>
 					
 						<li>
 						
 							<a
-								href="/singlehtml/238?cntId=77115a40101249ab805b14bcfba27791"
-								title='財政部發行「財115-7期」國庫券'
+								href="/singlehtml/238?cntId=4523c91d104440a984e0c9a4267dc5e6"
+								title='財政部發行「116甲2期」2年期公債'
 								
 								
-								 title='財政部發行「財115-7期」國庫券'>
+								 title='財政部發行「116甲2期」2年期公債'>
 						 
 							 
 							
 								<p>
 									
-									財政部發行「財115-7期」國庫券
+									財政部發行「116甲2期」2年期公債
 								</p> 
 								 
-								<span class="time">115-11-26</span> 
+								<span class="time">115-12-30</span> 
 							</a>
 						</li>
 					
 						<li>
 						
 							<a
-								href="/singlehtml/238?cntId=6623384e84ac489f82205aacdcc52aa2"
-								title='財政部督導公股銀行支持產業發展，國安基金適時進場穩定股市'
+								href="/singlehtml/238?cntId=72208b779d594166a3a1d771c539d823"
+								title='財政部發行「財116-2期」國庫券'
 								
 								
-								 title='財政部督導公股銀行支持產業發展，國安基金適時進場穩定股市'>
+								 title='財政部發行「財116-2期」國庫券'>
 						 
 							 
 							
 								<p>
 									
-									財政部督導公股銀行支持產業發展，國安基金適時進場穩定股市
+									財政部發行「財116-2期」國庫券
 								</p> 
 								 
-								<span class="time">115-11-23</span> 
+								<span class="time">115-12-29</span> 
 							</a>
 						</li>
 					
 						<li>
 						
 							<a
-								href="/singlehtml/238?cntId=ecd6210ead4d4c29aaf504c29620aae2"
-								title='財政部督導公股銀行提供金融協助支持產業發展'
+								href="/singlehtml/238?cntId=78efd14e60e4471d883d883d38e1598a"
+								title='財政部發行「116甲1期」5年期公債'
 								
 								
-								 title='財政部督導公股銀行提供金融協助支持產業發展'>
+								 title='財政部發行「116甲1期」5年期公債'>
 						 
 							 
 							
 								<p>
 									
-									財政部督導公股銀行提供金融協助支持產業發展
+									財政部發行「116甲1期」5年期公債
 								</p> 
 								 
-								<span class="time">115-11-21</span> 
+								<span class="time">115-12-29</span> 
 							</a>
 						</li>
 					
 						<li>
 						
 							<a
-								href="/singlehtml/238?cntId=b4a39979b1144cab95abd1e16f9eee97"
-								title='國安基金已進場護盤穩定臺股，請投資人保持信心'
+								href="/singlehtml/238?cntId=f2f01096bf734e968abba6c7a5f1ed1d"
+								title='財政部發行「116乙1期」20年期公債'
 								
 								
-								 title='國安基金已進場護盤穩定臺股，請投資人保持信心'>
+								 title='財政部發行「116乙1期」20年期公債'>
 						 
 							 
 							
 								<p>
 									
-									國安基金已進場護盤穩定臺股，請投資人保持信心
+									財政部發行「116乙1期」20年期公債
 								</p> 
 								 
-								<span class="time">115-11-21</span> 
+								<span class="time">115-12-28</span> 
 							</a>
 						</li>
 					
@@ -1092,7 +1092,7 @@ dots: true
     
         <div class="img-link-container row-quantity block-6" >
         
-            <div class="img-buttom time-filter-item" data-online-time="1787587200000" data-offline-time="0">
+            <div class="img-buttom time-filter-item" data-online-time="1798041600000" data-offline-time="0">
                 <a href="https://www.nta.gov.tw/multiplehtml/1522" title="公益彩券盈餘 " >
                         <div class="buttomImg-box">
                                 <img src="/graphicLinkImages/c18ff4c219db40279d1632f1c29ec595?imgKey=OzddXOTSs3FVyG6oJqCIePlPfgu3HUJpx2moPssNYKbtyoo1W9uk4QR6uKckhCg90wobdd%2F9d2A%3D"  alt=''>
@@ -1101,8 +1101,8 @@ dots: true
                         <p><table border="0" cellpadding="1" cellspacing="1" style="width:100%;">
 	<tbody>
 		<tr>
-			<td>115年10月</td>
-			<td style="text-align: right;"><span style="color:#1e8449;">6,978億元</span></td>
+			<td>115年11月</td>
+			<td style="text-align: right;"><span style="color:#1e8449;">7,001億元</span></td>
 		</tr>
 	</tbody>
 </table>
@@ -1116,8 +1116,8 @@ dots: true
                     </div>
                 </div>
             
-            <div class="img-buttom time-filter-item" data-online-time="1791216000000" data-offline-time="0">
-                <a href="https://www.nta.gov.tw/TDB/singlehtml/2622?cntId=nta_31052_2622" title="國庫支付電子化作業比率(另開視窗) "  target="_blank">
+            <div class="img-buttom time-filter-item" data-online-time="1796227200000" data-offline-time="0">
+                <a href="https://www.nta.gov.tw/TDB/singlehtml/2622?cntId=nta_31052_2622" title="國庫支付電子化作業比率" >
                         <div class="buttomImg-box">
                                 <img src="/graphicLinkImages/c18ff4c219db40279d1632f1c29ec595?imgKey=OzddXOTSs3FVyG6oJqCIeOWkIMKfUi3n0ksBL2cBEOBs%2FrEol750ecQWy5i7Fb5P0wobdd%2F9d2A%3D"  alt=''>
                         </div>
@@ -1125,8 +1125,8 @@ dots: true
                         <p><table border="0" cellpadding="1" cellspacing="1" style="width:100%;">
 	<tbody>
 		<tr>
-			<td>115年10月</td>
-			<td style="text-align: right;"><span style="color:#1e8449;">99%</span></td>
+			<td>115年11月</td>
+			<td style="text-align: right;"><span style="color:#1e8449;">98.99%</span></td>
 		</tr>
 	</tbody>
 </table>
@@ -1138,7 +1138,7 @@ dots: true
                     </div>
                 </div>
             
-            <div class="img-buttom time-filter-item" data-online-time="1793289600000" data-offline-time="0">
+            <div class="img-buttom time-filter-item" data-online-time="1798041600000" data-offline-time="0">
                 <a href="https://www.nta.gov.tw/singlehtml/296?cntId=nta_49_296" title="公益彩券經銷商就業機會." >
                         <div class="buttomImg-box">
                                 <img src="/graphicLinkImages/c18ff4c219db40279d1632f1c29ec595?imgKey=OzddXOTSs3FVyG6oJqCIeLuvLcJa2HmxtOH2AtzJzx09%2Bpjo3C3cLAO9oLje3jOt0wobdd%2F9d2A%3D"  alt=''>
@@ -1147,8 +1147,8 @@ dots: true
                         <p><table border="0" cellpadding="1" cellspacing="1" style="width:100%;">
 	<tbody>
 		<tr>
-			<td>115年10月</td>
-			<td style="text-align: right;"><span style="color:#1e8449;">75,766個</span></td>
+			<td>115年11月</td>
+			<td style="text-align: right;"><span style="color:#1e8449;">77,102個</span></td>
 		</tr>
 	</tbody>
 </table>
@@ -1169,8 +1169,8 @@ dots: true
                         <p><table border="0" cellpadding="1" cellspacing="1" style="width:100%;">
 	<tbody>
 		<tr>
-			<td>115年10月</td>
-			<td style="text-align: right;"><span style="color:#1e8449;">97.20%</span></td>
+			<td>115年11月</td>
+			<td style="text-align: right;"><span style="color:#1e8449;">97.10%</span></td>
 		</tr>
 	</tbody>
 </table>
@@ -1191,8 +1191,8 @@ dots: true
                         <p><table border="0" cellpadding="1" cellspacing="1" style="width:100%;">
 	<tbody>
 		<tr>
-			<td>115年10月</td>
-			<td style="text-align: right;"><span style="color:#1e8449;">882.97萬包 / 41.56萬公升</span></td>
+			<td>115年11月</td>
+			<td style="text-align: right;"><span style="color:#1e8449;">916.85萬包 / 47.13萬公升</span></td>
 		</tr>
 	</tbody>
 </table>
@@ -1206,7 +1206,7 @@ dots: true
                     </div>
                 </div>
             
-            <div class="img-buttom time-filter-item" data-online-time="1793289600000" data-offline-time="0">
+            <div class="img-buttom time-filter-item" data-online-time="1796227200000" data-offline-time="0">
                 <a href="https://www.nta.gov.tw/AQC/singlehtml/1590?cntId=nta_3781_1590" title="財政部優質酒類認證成果." >
                         <div class="buttomImg-box">
                                 <img src="/graphicLinkImages/c18ff4c219db40279d1632f1c29ec595?imgKey=OzddXOTSs3FVyG6oJqCIeI3kPVeQQdRGJwcux1%2FGiYgtKXkVuMhkWQVnTYCWsGSX0wobdd%2F9d2A%3D"  alt=''>
@@ -1215,8 +1215,8 @@ dots: true
                         <p><table border="0" cellpadding="1" cellspacing="1" style="width:100%;">
 	<tbody>
 		<tr>
-			<td>115年10月</td>
-			<td style="text-align: right;"><span style="color:#1e8449;">296項酒品</span></td>
+			<td>115年11月</td>
+			<td style="text-align: right;"><span style="color:#1e8449;">303項酒品</span></td>
 		</tr>
 	</tbody>
 </table>
@@ -2259,10 +2259,10 @@ dots: true
   
                   <div class="other">
                       
-                          <span>更新日期:115-12-01</span>
+                          <span>更新日期:115-12-31</span>
                       
                       
-                          <span>瀏覽次數:5956441</span>
+                          <span>瀏覽次數:5984818</span>
                       
                   </div>
               </div>
@@ -2271,7 +2271,7 @@ dots: true
               	
                   
   	                <div>
-  	                    <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20231123172127" title='通過AA無障礙網頁檢測' target="_blank">
+  	                    <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20261116114010" title='通過AA無障礙網頁檢測' target="_blank">
   	                        <img src="data:image/png;base64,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" border="0" height="31" alt='通過AA無障礙網頁檢測' />
   	                    </a>
   	                </div>
